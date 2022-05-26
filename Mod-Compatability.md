@@ -12,6 +12,7 @@ The following mods have been tested and found to work well with Abandoned Settle
 
 - AwwScrap [[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1542310718)]
   - AwwScrap ramps up the challenge by returning only scrap materials from salvage
+  - Be aware that AwwScrap can drastically slow your early game so you may wish to do your own tests before using on a game you care about. 
 
 # Other Modular Encounters Mods
 
