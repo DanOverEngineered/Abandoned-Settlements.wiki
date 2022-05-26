@@ -1,4 +1,4 @@
-## Does this work with <insert mod here>?
+## Does this work with `<insert mod here>`?
 
 Check the [Mod Compatability](https://github.com/DanOverEngineered/Abandoned-Settlements/wiki/Mod-Compatability) page.  If the mod is not listed you are welcome to test it yourself and report your findings over in [General Discussion](https://github.com/DanOverEngineered/Abandoned-Settlements/discussions/categories/general)
 
