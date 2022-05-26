@@ -2,7 +2,7 @@
 
 The following mods have specific support within Abandoned Settlements
 
-- Daily Needs Survival Kit [Steam](https://steamcommunity.com/workshop/filedetails/?id=1608841667)
+- Daily Needs Survival Kit [[Steam](https://steamcommunity.com/workshop/filedetails/?id=1608841667)]
 
 # Tested Mods
 
