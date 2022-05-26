@@ -6,7 +6,7 @@ Check the [Mod Compatability](https://github.com/DanOverEngineered/Abandoned-Set
 
 ## Will drones come to destroy my base?
 
-With this mod, no. We do have a plan to add optional drones attacks in the future
+With this mod, no. We do have a plan to add optional drone attacks in the future, possibly as a separate mod you can add if you want to.
 
 ***
 
