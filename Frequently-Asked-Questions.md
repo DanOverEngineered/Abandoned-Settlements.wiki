@@ -24,5 +24,5 @@ Spawn rate is governed by the MES mod, the default is around 6km. In Single Play
 
 ## I find some settlements too hard, what can I do?
 
-Settlements start with few or no defenses, as you progress they become harder to tackle. If you're struggling with a particular settlement, consider approaching from a different direction and make use of terrain and other cover.
+Settlements start with few or no defenses, as you progress they become harder to tackle. If you're struggling with a particular settlement, consider approaching from a different direction and make use of terrain and other cover.  You may even find buildings create blind spots you can use to your advantage. 
 
