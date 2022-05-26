@@ -1,4 +1,4 @@
-# Welcome to the Abandoned-Settlements wiki!
+# Welcome to the Abandoned Settlements wiki!
 
 Abandoned Settlements is an expansion for [Space Engineers](https://store.steampowered.com/app/244850/Space_Engineers/) and works along side the [Modular Encounters](https://steamcommunity.com/workshop/filedetails/?id=1521905890) mod by MeridiusIX.  Abandoned Settlements is available on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2310821218).
 
