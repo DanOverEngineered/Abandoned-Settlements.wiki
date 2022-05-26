@@ -13,6 +13,10 @@ The following mods have been tested and found to work well with Abandoned Settle
 - AwwScrap [[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1542310718)]
   - AwwScrap ramps up the challenge by returning only scrap materials from salvage
 
+# Other Modular Encounters Mods
+
+Abandoned Settlements uses a unique, descriptive naming convention so should be compatible with other MES mods.  That said, achieving balanced game-play is challenging for just one mod and practically impossible across multiple mods from different authors.  We advise doing your own tests on the combination of mods you want to use.
+
 
 # Mods with known issues
 
