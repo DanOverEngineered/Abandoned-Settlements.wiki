@@ -2,12 +2,22 @@
 
 Check the [Mod Compatability](https://github.com/DanOverEngineered/Abandoned-Settlements/wiki/Mod-Compatability) page.  If the mod is not listed you are welcome to test it yourself and report your findings over in [General Discussion](https://github.com/DanOverEngineered/Abandoned-Settlements/discussions/categories/general)
 
+***
+
 - Will drones come to destroy my base?
 
 With this mod, no. We do have a plan to add optional drones attacks in the future
 
+***
+
 - Can I add this to an existing save?
+
 The mod can be added and removed at any time.  Settlements that already spawned will remain but no new ones will appear until you re-add the mod.
 
+***
+
 - How far do I need to travel to find new settlements?
+
 Spawn rate is governed by the MES mod, the default is around 6km. In Single Player and Admin mode you have the option to trigger spawns manual, details can be found in Useful Commands
+
+***
