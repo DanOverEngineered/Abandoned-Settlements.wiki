@@ -6,4 +6,5 @@
   - [Other Modular Encounters Mods](https://github.com/DanOverEngineered/Abandoned-Settlements/wiki/Mod-Compatability#other-modular-encounters-mods)
   - [Mods With Known Issues](https://github.com/DanOverEngineered/Abandoned-Settlements/wiki/Mod-Compatability#mods-with-known-issues)
 - [Useful Commands](https://github.com/DanOverEngineered/Abandoned-Settlements/wiki/Useful-Commands)
+- [Known Issues](https://github.com/DanOverEngineered/Abandoned-Settlements/wiki/Known-Issues)
 
