@@ -4,7 +4,7 @@ New issues for this mod can be submitted from the issues tab of this repository.
 
 These use the voxel cutting feature of Modular Encounters.  This is considered experimental and relies heavily on voxel behavior in Space Engineers.  At this time, you may (probably will) find voxels encroaching the mine tunnels.  The issue is mostly visual and the mines should be playable.
 
-This issue is being tracked in bug #49
+This issue is being tracked in [Bug: #49](https://github.com/DanOverEngineered/Abandoned-Settlements/issues/49)
 
 - Prefabs Colliding
 
