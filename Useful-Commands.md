@@ -5,3 +5,20 @@ This is a curated list of useful commands, the full list can be found over at th
 
 ## GetDiagnostics
 /MES.Info.GetDiagnostics Copies detailed diagnostic data to the clipboard, including mods, settings, spawn eligibility and environment data.
+
+## RemoveAllNpcs
+/MES.Debug.RemoveAllNpcs
+
+## Get Eligible Spawns At Position
+/MES.Info.GetEligibleSpawnsAtPosition
+/MES.GESAP
+
+## Get Threat Score
+/MES.Info.GetThreatScore
+/MES.GTS
+
+## Spawn Planetary Installation
+/MES.Spawn.PlanetaryInstallation
+/MES.SPI
+or 
+/MES.SPI./<SubtypeId/>
