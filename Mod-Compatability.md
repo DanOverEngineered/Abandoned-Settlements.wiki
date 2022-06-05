@@ -14,6 +14,9 @@ The following mods have been tested and found to work well with Abandoned Settle
   - AwwScrap ramps up the challenge by returning only scrap materials from salvage
   - Be aware that AwwScrap can drastically slow your early game so you may wish to do your own tests before using on a game you care about. 
 
+- Perpetually Perturbed Pirates [[Steam](https://steamcommunity.com/workshop/filedetails/?id=1992435623)]
+  - Keeps the SPRT faction hostile, no matter how many settlements you raid
+
 # Other Modular Encounters Mods
 
 Abandoned Settlements uses a unique, descriptive naming convention so should be compatible with other MES mods.  That said, achieving balanced game-play is challenging for just one mod and practically impossible across multiple mods from different authors.  We advise doing your own tests on the combination of mods you want to use.
