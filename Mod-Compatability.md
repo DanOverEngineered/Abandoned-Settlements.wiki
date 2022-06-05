@@ -21,4 +21,4 @@ Abandoned Settlements uses a unique, descriptive naming convention so should be 
 
 # Mods with known issues
 
-You can report mods that conflict with Abandoned Settlements over in [General Discussions](https://github.com/DanOverEngineered/Abandoned-Settlements/discussions/categories/general).  We may not always be able to fix conflicts but will summarise them here.
+You can report mods that conflict with Abandoned Settlements over on [Discord](https://discord.gg/e3znahZuVw).  We may not always be able to fix conflicts but will summarise them here.
