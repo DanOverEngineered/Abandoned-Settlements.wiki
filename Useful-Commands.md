@@ -33,3 +33,7 @@ This is a curated list of useful commands, the full list can be found over at th
 or 
 
 \/MES.SPI.\<SubtypeId\>
+
+## Get Spawn Record
+
+\/MES.IGLSD.SpawnRecord
