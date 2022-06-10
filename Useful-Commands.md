@@ -36,4 +36,4 @@ or
 
 ## Get Spawn Record
 
-\/MES.IGLSD.SpawnRecord
+\/MES.IGLSD.SpawnRecord returns recent spawn attempts and reason for failure
