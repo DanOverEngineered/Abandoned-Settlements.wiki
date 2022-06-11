@@ -37,3 +37,6 @@ or
 ## Get Spawn Record
 
 \/MES.IGLSD.SpawnRecord returns recent spawn attempts and reason for failure
+
+## Threat handicap
+/MES.Settings.General.ThreatReductionHandicap.Value allows you to adjust your threat score, negative values increase threat score
