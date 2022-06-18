@@ -44,5 +44,7 @@ or
 
 ## Set Sandbox Variables
 /MES.Debug.ChangeBool.AS2-No-Turrets.true disables turrets on new spawns
+
 /MES.Debug.ChangeBool.AS2-No-Bots.true disables bots on new spawns
+
 This affects new spawns only, if bots or turrets have already been spawned they will remain active 
