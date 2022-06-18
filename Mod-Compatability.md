@@ -7,7 +7,8 @@ The following mods have specific support within Abandoned Settlements
   - Small quantities of food and water will appear in settlements if you are using this mod. 
 - **AiEnabled** [[Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2596208372)]
   - Adds hostile and friendly NPCs
-  - Hostile NPCs will spawn around settlements
+  - Hostile NPC bots will spawn around settlements
+  - Bots carry small amounts of loot
 
 # Tested Mods
 
