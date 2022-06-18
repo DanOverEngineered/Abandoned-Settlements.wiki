@@ -40,3 +40,9 @@ or
 
 ## Threat handicap
 /MES.Settings.General.ThreatReductionHandicap.Value allows you to adjust your threat score, negative values increase threat score
+
+
+## Set Sandbox Variables
+/MES.Debug.ChangeBool.AS2-No-Turrets.true disables turrets on new spawns
+/MES.Debug.ChangeBool.AS2-No-Bots.true disables bots on new spawns
+This affects new spawns only, if bots or turrets have already been spawned they will remain active 
